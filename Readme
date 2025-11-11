@@ -1,0 +1,72 @@
+# 🎬 Movie App — React + Vite + TMDB API
+
+A beautiful, modern, Netflix‑style movie browsing application built using **React**, **Vite**, and **The Movie Database (TMDB) API**. Users can search movies, view details, add favorites, and explore trending content.
+ 🚀 Features
+
+* ✅ Search movies in real‑time
+* ✅ Browse popular & trending movies
+* ✅ View full movie details (overview, release year, poster)
+* ✅ Add/remove favorites using Context API
+* ✅ Smooth hover animations like Netflix
+* ✅ Responsive UI (Mobile → Desktop)
+* ✅ API integration using Axios
+* ✅ Clean React folder structure
+ 🛠️ Tech Stack
+
+* **React + Vite** – fast, modern frontend setup
+* **React Router DOM** – routing
+* **Axios** – API calls
+* **TMDB API** – movie data
+* **CSS** – custom UI + animations
+* **Context API** – global state management
+ 📂 Folder Structure
+
+MovieApp/
+│── src/
+│   ├── Components/
+│   ├── contexts/
+│   ├── services/
+│   ├── styles/
+│   ├── App.jsx
+│   └── main.jsx
+│── public/
+│── package.json
+│── README.md
+
+Getting Started
+ 1️⃣ Clone Repository
+bash
+git clone https://github.com/keerthanaart/Movie.git
+cd Movie
+ 2️⃣ Install Dependencies
+bash
+npm install
+ 3️⃣ Run Development Server
+bash
+npm run dev
+ 4️⃣ Build for Production
+
+npm run build
+ 🔑 TMDB API Setup
+
+Edit `api.js` and add your TMDB API key:
+
+```js
+const API_KEY = "YOUR_API_KEY";
+
+Get your key here: [https://www.themoviedb.org/](https://www.themoviedb.org/)
+
+## ✅ Deployment Options
+
+* Netlify (best for Vite)
+* Vercel
+* GitHub Pages
+ 👩‍💻 Author
+
+**Keerthana**
+Frontend Developer | React Enthusiast
+
+GitHub: [https://github.com/keerthanaart](https://github.com/keerthanaart)
+
+
+If you like this project, please give it a **star ⭐ on GitHub**!
